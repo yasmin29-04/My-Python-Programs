@@ -1,0 +1,13 @@
+import math
+number=float(input("Enter a Number:"))
+square_root=math.sqrt(number)
+print("square root:",square_root)
+sine=math.sin(number)
+print("sine:",sine)
+cosine=math.cos(number)
+print("cosine:",cosine)
+tangent=math.tan(number)
+print("tangent:",tangent)
+log_base10=math.log10(number)
+print("Logarithm(base10):",log_base10)
+natural_log=math.log(number)
